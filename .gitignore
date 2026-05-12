@@ -1,0 +1,17 @@
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.log
+
+.streamlit/secrets.toml
+
+app.before_design_tokens.py
+sample_data.csv
+
+data/gu_susi_score_100_by_year.csv
+data/gu_susi_score_adjusted_by_year.before_update.csv
+data/seoul_hotplaces.csv
+data/seoul_hotplaces_kakao.csv
+data/refined_healing_spots_자치구균등.csv
+data/assets/susi_marker.png
+data/stress_solutions/
